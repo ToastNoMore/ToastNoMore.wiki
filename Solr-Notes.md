@@ -1,4 +1,6 @@
-#Solr Features
+#Solr Notes
+
+## Features
 
 This document summarises Apache Solr (http://lucene.apache.org/solr) search features for the purposes of determining UX capabilities.
 
