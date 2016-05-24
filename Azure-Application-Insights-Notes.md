@@ -14,11 +14,9 @@ Multiple instrumentation keys for javascript | https://social.msdn.microsoft.com
 
 Performance Counters | https://blogs.msdn.microsoft.com/visualstudioalm/2015/04/01/application-insights-choose-your-own-performance-counters/  
 
-
-
+## Application Insights Limits  
 https://azure.microsoft.com/en-us/documentation/articles/app-insights-api-custom-events-metrics/#limits   
 
-## Application Insights Limits  
 There are some limits on the number of metrics and events per application (that is, per instrumentation key).
 
 A maximum rate per second which applies separately to each instrumentation key. Above the limit, some data will be dropped.
