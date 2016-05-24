@@ -1,3 +1,5 @@
+#Azure Application Insights Notes
+
 Getting Started: https://azure.microsoft.com/en-us/documentation/articles/app-insights-api-custom-events-metrics/  
 
 * App Insights Service Status: http://blogs.msdn.com/b/applicationinsights-status/ 
@@ -13,8 +15,6 @@ Multiple instrumentation keys for javascript | https://social.msdn.microsoft.com
 Performance Counters | https://blogs.msdn.microsoft.com/visualstudioalm/2015/04/01/application-insights-choose-your-own-performance-counters/  
 
 
-
-#Azure Application Insights Notes
 
 https://azure.microsoft.com/en-us/documentation/articles/app-insights-api-custom-events-metrics/#limits   
 
