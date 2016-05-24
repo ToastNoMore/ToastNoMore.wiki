@@ -52,7 +52,7 @@ https://msdn.microsoft.com/en-us/library/office/dn962160(v=office.16).aspx
 ### Contact Card
 The formatting can be changed, but the [UCWA Demo](https://ucwa.skype.com/login/explore) shows presence controls as shown in the image below. The operations that can be performend are: **{ Get Presence, Set Presence, Reset Presence, Get Note, Set Note, Reset Note, Get Photo }**  
 
-![](images/SkypeUCWADemo2.png)
+![](https://github.com/Toastbuster/Toastbuster/blob/master/Skype/images/SkypeUCWADemo2.png)
 
 ### Integrating Skype Instant Messaging (Open Client Application)
 
@@ -72,4 +72,4 @@ HowTo Outlook IM links | http://www.howto-outlook.com/howto/messaginglinks.htm
  
 ### Embedding - Two Party and Multi-Party IM (sendMessage)
 The example from the [UCWA Demo](https://ucwa.skype.com/login/explore) showing Two Party IM
-![](images/SkypeUCWADemoSendMessages1.png)
+![](https://github.com/Toastbuster/Toastbuster/blob/master/Skype/images/SkypeUCWADemoSendMessages1.png)
