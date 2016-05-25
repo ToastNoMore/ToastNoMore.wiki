@@ -1,0 +1,1 @@
+How to: Determine Which .NET Framework Versions Are Installed | https://msdn.microsoft.com/en-us/library/hh925568
