@@ -4,11 +4,11 @@ HTML5 Specifications | https://www.w3.org/TR/html5/
 HTML5 Logo | https://www.w3.org/html/logo/  
 
 # CSS 
-CSS W3C | https://www.w3.org/Style/CSS/
-CSS Snapshot | https://www.w3.org/TR/CSS/
-
+CSS W3C | https://www.w3.org/Style/CSS/  
+CSS Snapshot | https://www.w3.org/TR/CSS/  
+  
 # Web Components | Polymer
-What happened to web components? | http://www.2ality.com/2015/08/web-component-status.html
+What happened to web components? | http://www.2ality.com/2015/08/web-component-status.html  
 
 Polymer Shadow DOM | https://www.polymer-project.org/1.0/blog/shadydom
 
