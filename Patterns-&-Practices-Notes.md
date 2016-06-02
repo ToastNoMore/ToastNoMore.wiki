@@ -9,6 +9,6 @@ Services Locator (... is an Anti-Pattern) | http://blog.ploeh.dk/2010/02/03/Serv
 
     
 Unity Framework | https://msdn.microsoft.com/en-us/library/ff647202.aspx   
-    * Unity 3 (2013) | https://msdn.microsoft.com/en-us/library/dn170416.aspx   
-    * Dependency Injection using Unity | https://msdn.microsoft.com/en-us/library/dn223671(v=pandp.30).aspx
+- Unity 3 (2013) | https://msdn.microsoft.com/en-us/library/dn170416.aspx   
+- Dependency Injection using Unity | https://msdn.microsoft.com/en-us/library/dn223671(v=pandp.30).aspx
 
