@@ -8,7 +8,8 @@ Dependency Inversion (DI) | http://martinfowler.com/articles/injection.html
 Services Locator (... is an Anti-Pattern) | http://blog.ploeh.dk/2010/02/03/ServiceLocatorisanAnti-Pattern/   
 
     
-Unity Framework | https://msdn.microsoft.com/en-us/library/ff647202.aspx   
+Unity Framework | https://github.com/unitycontainer/unity | https://msdn.microsoft.com/en-us/library/ff647202.aspx  
+- Unity going forward (2015) | https://weblogs.asp.net/cibrax/the-future-of-unity | https://blogs.msdn.microsoft.com/dotnet/2015/08/21/the-future-of-unity/   
 - Unity 3 (2013) | https://msdn.microsoft.com/en-us/library/dn170416.aspx   
 - Dependency Injection using Unity | https://msdn.microsoft.com/en-us/library/dn223671(v=pandp.30).aspx
 
