@@ -13,3 +13,5 @@ Unity Framework | https://github.com/unitycontainer/unity | https://msdn.microso
 - Unity 3 (2013) | https://msdn.microsoft.com/en-us/library/dn170416.aspx   
 - Dependency Injection using Unity | https://msdn.microsoft.com/en-us/library/dn223671(v=pandp.30).aspx
 
+Aspect Oriented Programming | https://en.wikipedia.org/wiki/Aspect-oriented_programming  
+- PostSharp | https://www.postsharp.net   
