@@ -1,17 +1,21 @@
 #Patterns & Practices Notes
 Microsoft Patterns & Practices | https://msdn.microsoft.com/en-us/library/ff921345.aspx   
 
+## Cloud Servies
 Cloud Services | https://azure.microsoft.com/en-us/documentation/learning-paths/cloud-services/   
 
+## Inversion of Control & Dependency Injection
 Inversion of Control (IoC) | http://martinfowler.com/bliki/InversionOfControl.html   
-Dependency Inversion (DI) | http://martinfowler.com/articles/injection.html   
+Dependency Injection (DI) | http://martinfowler.com/articles/injection.html   
 Services Locator (... is an Anti-Pattern) | http://blog.ploeh.dk/2010/02/03/ServiceLocatorisanAnti-Pattern/   
 
-    
+### Unity Framework (.NET)   
 Unity Framework | https://github.com/unitycontainer/unity | https://msdn.microsoft.com/en-us/library/ff647202.aspx  
 - Unity going forward (2015) | https://weblogs.asp.net/cibrax/the-future-of-unity | https://blogs.msdn.microsoft.com/dotnet/2015/08/21/the-future-of-unity/   
 - Unity 3 (2013) | https://msdn.microsoft.com/en-us/library/dn170416.aspx   
 - Dependency Injection using Unity | https://msdn.microsoft.com/en-us/library/dn223671(v=pandp.30).aspx
 
+## Aspect Oriented Programming
 Aspect Oriented Programming | https://en.wikipedia.org/wiki/Aspect-oriented_programming  
-- PostSharp | https://www.postsharp.net   
+  
+PostSharp | https://www.postsharp.net   
