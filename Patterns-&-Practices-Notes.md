@@ -10,7 +10,9 @@ Dependency Injection (DI) | http://martinfowler.com/articles/injection.html
 Services Locator (... is an Anti-Pattern) | http://blog.ploeh.dk/2010/02/03/ServiceLocatorisanAnti-Pattern/   
 
 Scott Hanselman - List of .NET Dependency Injection Containers | http://www.hanselman.com/blog/ListOfNETDependencyInjectionContainersIOC.aspx   
-  
+
+Vladimir Kloz - IoC HowTo | https://github.com/IoCHowTo
+
 ### Unity Framework (.NET)   
 Unity Framework | https://github.com/unitycontainer/unity | https://msdn.microsoft.com/en-us/library/ff647202.aspx  
 - Unity going forward (2015) | https://weblogs.asp.net/cibrax/the-future-of-unity | https://blogs.msdn.microsoft.com/dotnet/2015/08/21/the-future-of-unity/   
