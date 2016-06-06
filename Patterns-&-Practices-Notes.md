@@ -11,7 +11,24 @@ Services Locator (... is an Anti-Pattern) | http://blog.ploeh.dk/2010/02/03/Serv
 
 Scott Hanselman - List of .NET Dependency Injection Containers | http://www.hanselman.com/blog/ListOfNETDependencyInjectionContainersIOC.aspx   
 
-Vladimir Kloz - IoC HowTo | https://github.com/IoCHowTo
+Vladimir Kloz - IoC HowTo (Unity) | https://github.com/IoCHowTo
+
+Daniel Palme - IoC Container Comparison and Benchmarks | http://www.palmmedia.de/blog/2011/8/30/ioc-container-benchmark-performance-comparison | https://github.com/danielpalme/IocPerformance  
+
+### IoC Containers
+Good Performance
+- DryIoC | https://bitbucket.org/dadhi/dryioc  
+- LightInject | https://github.com/seesharper/LightInject
+- SimpleInjector | https://simpleinjector.org/index.html
+
+Middling 
+- AutoFac | http://autofac.org/
+- Catel | http://www.catelproject.com/
+- Windsor | http://www.castleproject.org/  
+- Unity | https://github.com/unitycontainer/unity/
+
+Worst Performance
+- Ninject | http://www.ninject.org/ 
 
 ### Unity Framework (.NET)   
 Unity Framework | https://github.com/unitycontainer/unity | https://msdn.microsoft.com/en-us/library/ff647202.aspx  
