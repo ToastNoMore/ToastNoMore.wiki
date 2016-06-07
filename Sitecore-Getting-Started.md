@@ -15,6 +15,9 @@ Sitecore modules compatiblity table       | https://kb.sitecore.net/articles/541
 Sitecore Instance Manager                 | https://marketplace.sitecore.net/en/Modules/Sitecore_Instance_Manager.aspx  
   
 ## Other Sitecore Resources
+RoboMongo                       | https://robomongo.org/   
+MongoVUE                        | http://www.mongovue.com/   
+  
 LaunchSitecore demo site        | http://www.launchsitecore.net/download  
 Sitecore Rocks                  | http://vsplugins.sitecore.net/    
 Advanced MVC Sitecore           | https://www.youtube.com/watch?v=k3Gd1MW1WXI  
