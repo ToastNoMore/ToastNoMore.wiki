@@ -12,7 +12,8 @@ Sitecore compatibility table              | https://kb.sitecore.net/articles/087
 Sitecore MVC compatibility table          | https://kb.sitecore.net/articles/522918  
 Sitecore modules compatiblity table       | https://kb.sitecore.net/articles/541788  
    
-
+Sitecore Instance Manager                 | https://marketplace.sitecore.net/en/Modules/Sitecore_Instance_Manager.aspx  
+  
 ## Other Sitecore Resources
 LaunchSitecore demo site        | http://www.launchsitecore.net/download  
 Sitecore Rocks                  | http://vsplugins.sitecore.net/    
