@@ -1,7 +1,16 @@
 # Sitecore Getting Started
+## Sitecore Official Sites
+Sitecore developer site                   | http://dev.sitecore.net   
+Sitecore documents                        | http://doc.sitecore.net  
+Sitecore marketplace (ISVs)               | http://marketplace.sitecore.net  
+Sitecore knowledge base                   | http://kb.sitecore.net  
+Sitecore community                        | http://community.sitecore.net  
+Sitecore support                           | http://support.sitecore.net  
+Sitecore community documents              | http://sitecore-community.github.io/docs  
+      
+## Other Sitecore Resources
 LaunchSitecore demo site        | http://www.launchsitecore.net/download  
-Sitecore Rocks                  | http://vsplugins.sitecore.net/   
-Sitecore developer site         | http://dev.sitecore.net  
+Sitecore Rocks                  | http://vsplugins.sitecore.net/    
 Advanced MVC Sitecore           | https://www.youtube.com/watch?v=k3Gd1MW1WXI  
 Documentation for Sitecore 8 Devs   | http://www.sitecore.net/learn/blogs/technical-blogs/john-west-sitecore-blog/posts/2015/06/documentation-for-sitecore-8-developers.aspx  
 Sitecore 7.5 and xDB Preview | https://www.youtube.com/watch?v=gWXxcZ9QKhU  
