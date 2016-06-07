@@ -5,9 +5,11 @@ Sitecore documents                        | http://doc.sitecore.net
 Sitecore marketplace (ISVs)               | http://marketplace.sitecore.net  
 Sitecore knowledge base                   | http://kb.sitecore.net  
 Sitecore community                        | http://community.sitecore.net  
-Sitecore support                           | http://support.sitecore.net  
+Sitecore support                          | http://support.sitecore.net  
 Sitecore community documents              | http://sitecore-community.github.io/docs  
-      
+  
+Sitecore compatibility table              | https://kb.sitecore.net/articles/087164  
+
 ## Other Sitecore Resources
 LaunchSitecore demo site        | http://www.launchsitecore.net/download  
 Sitecore Rocks                  | http://vsplugins.sitecore.net/    
