@@ -1,7 +1,7 @@
 # Sitecore Getting Started
 ## Sitecore Official Sites
 Sitecore developer site                   | http://dev.sitecore.net   
-Sitecore <= 7.5 developer site            | http://sdn.sitecore.net
+Sitecore <= 7.5 developer site            | http://sdn.sitecore.net  
 Sitecore documents                        | http://doc.sitecore.net  
 Sitecore marketplace (ISVs)               | http://marketplace.sitecore.net  
 Sitecore knowledge base                   | http://kb.sitecore.net  
