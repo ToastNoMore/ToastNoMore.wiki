@@ -16,6 +16,7 @@ Sitecore modules compatiblity table       | https://kb.sitecore.net/articles/541
 Sitecore Instance Manager                 | https://marketplace.sitecore.net/en/Modules/Sitecore_Instance_Manager.aspx  
   
 ## Other Sitecore Resources
+C:\> choco install mongodb  
 RoboMongo                       | https://robomongo.org/   
 MongoVUE                        | http://www.mongovue.com/   
   
