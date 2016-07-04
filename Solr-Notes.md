@@ -13,7 +13,7 @@ Famous examples:
 * NASA | https://pds.jpl.nasa.gov/tools/data-search/
 * Disney | http://www.disney.com/
 * Goldman Sachs | http://www.goldmansachs.com/
-* Apple | http://www.disney.com/
+* Apple | http://www.apple.com/
 
 Some usage examples:
 * http://evolvingweb.github.io/ajax-solr/examples/reuters/
