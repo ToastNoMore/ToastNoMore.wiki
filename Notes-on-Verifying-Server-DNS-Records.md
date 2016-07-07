@@ -13,4 +13,5 @@ To use Nslookup to verify the SRV records, follow these steps:
 ##GPResult  
 Displays the Resultant Set of Policy (RSoP) information for a remote user and computer.   
 https://technet.microsoft.com/en-us/library/cc733160(v=ws.11).aspx  
-gpresult /z  
+   
+C:\>gpresult /z  
