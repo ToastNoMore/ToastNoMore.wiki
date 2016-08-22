@@ -1,4 +1,4 @@
-#Notes on Verifying Server DNS Records
+#Verifying Server DNS Records Notes 
 
 ##How to verify that SRV DNS records have been created for a domain controller
 https://support.microsoft.com/en-gb/kb/816587  
