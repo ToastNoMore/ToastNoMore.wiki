@@ -1,5 +1,5 @@
 ##SharePoint Online App Model
-Ahttps://channel9.msdn.com/Events/TechEd/Europe/2014/DEV-B308
+Transforming Your SharePoint Full Trust Code to the SharePoint App Model | https://channel9.msdn.com/Events/TechEd/Europe/2014/DEV-B308    
 
 * Do not use site definitions/ web templates
 * Do not use Sandbox solutions
