@@ -1,6 +1,6 @@
 Microsoft Patterns & Practices | https://msdn.microsoft.com/en-us/library/ff921345.aspx   
 
-## Cloud Servies
+## Cloud Services
 Cloud Services | https://azure.microsoft.com/en-us/documentation/learning-paths/cloud-services/   
 
 ## Inversion of Control & Dependency Injection
