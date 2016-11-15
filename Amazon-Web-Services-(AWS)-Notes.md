@@ -2,6 +2,6 @@ White Papers | https://aws.amazon.com/whitepapers/
 Certification Preparation | https://aws.amazon.com/certification/certification-prep/    
 
 CloudFormation Designer | https://console.aws.amazon.com/cloudformation/designer  
-        Cloud Formation Documents | http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/working-with-templates-cfn-designer.html   
+* Cloud Formation Documents | http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/working-with-templates-cfn-designer.html   
 
  
