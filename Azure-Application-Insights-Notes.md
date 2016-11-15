@@ -1,4 +1,4 @@
-#Azure Application Insights Notes
+![Application Insights Overview](https://github.com/Toastbuster/Toastbuster/blob/master/Azure/images/ApplicationInsightsOverview.png?raw=true)
 
 Getting Started: https://azure.microsoft.com/en-us/documentation/articles/app-insights-api-custom-events-metrics/  
 
