@@ -1,1 +1,1 @@
-with OpenAI, a nonprofit AI research organization co-founded by Elon Musk, Sam Altman, Greg Brockman and Ilya Sutskever + Microsoft Partnership | https://blogs.microsoft.com/blog/2016/11/15/advancing-ambition-democratize-artificial-intelligence    
+OpenAI a nonprofit AI research organization co-founded by Elon Musk, Sam Altman, Greg Brockman and Ilya Sutskever + Microsoft Partnership | https://blogs.microsoft.com/blog/2016/11/15/advancing-ambition-democratize-artificial-intelligence    
