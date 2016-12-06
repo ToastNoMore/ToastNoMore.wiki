@@ -3,7 +3,7 @@ https://en.wikipedia.org/wiki/List_of_content_management_systems
 Sitecore | http://www.sitecore.net/  
 Adobe Experience Manager | http://www.adobe.com/marketing-cloud/enterprise-content-management.html  
 Umbraco | https://umbraco.com/  
-Kentico | http://www.kentico.com/
+Kentico | http://www.kentico.com/  
 WordPress | https://wordpress.com/   
   
 ## REVIEWS
