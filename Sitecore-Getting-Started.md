@@ -16,8 +16,10 @@ Sitecore modules compatiblity table       | https://kb.sitecore.net/articles/541
    
 Sitecore Instance Manager                 | https://marketplace.sitecore.net/en/Modules/Sitecore_Instance_Manager.aspx  
 
-## Sitecore HELIX
+## Sitecore HELIX and HABITAT
 Helix is the overall design principles and conventions for Sitecore development | http://helix.sitecore.net/   
+Sitecore Habitat is a range of sites demonstrating the capabilities of the Sitecore Experience Platform. | http://habitat.sitecore.net/  
+GitHub Habitat | http://github.com/sitecore/habitat   
     
 ## Other Sitecore Resources
 C:\> choco install mongodb  
