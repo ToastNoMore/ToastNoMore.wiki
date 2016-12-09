@@ -15,7 +15,10 @@ Sitecore MVC compatibility table          | https://kb.sitecore.net/articles/522
 Sitecore modules compatiblity table       | https://kb.sitecore.net/articles/541788  
    
 Sitecore Instance Manager                 | https://marketplace.sitecore.net/en/Modules/Sitecore_Instance_Manager.aspx  
-  
+
+## Sitecore HELIX
+Helix is the overall design principles and conventions for Sitecore development | http://helix.sitecore.net/   
+    
 ## Other Sitecore Resources
 C:\> choco install mongodb  
 RoboMongo                       | https://robomongo.org/   
