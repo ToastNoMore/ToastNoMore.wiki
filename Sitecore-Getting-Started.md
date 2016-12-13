@@ -8,7 +8,7 @@ Sitecore knowledge base                   | http://kb.sitecore.net
 Sitecore community                        | http://community.sitecore.net  
 Sitecore support                          | http://support.sitecore.net  
 Sitecore community documents              | http://sitecore-community.github.io/docs  
-Skitecore Portal                          | https://portal.sitecore.net   
+Sitecore Portal                           | https://portal.sitecore.net   
    
 Sitecore compatibility table              | https://kb.sitecore.net/articles/087164   
 Sitecore MVC compatibility table          | https://kb.sitecore.net/articles/522918  
