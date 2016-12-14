@@ -20,6 +20,9 @@ Sitecore Instance Manager                 | https://marketplace.sitecore.net/en/
 Helix is the overall design principles and conventions for Sitecore development | http://helix.sitecore.net/   
 Sitecore Habitat is a range of sites demonstrating the capabilities of the Sitecore Experience Platform. | http://habitat.sitecore.net/  
 GitHub Habitat | http://github.com/sitecore/habitat   
+
+## Sitecore Azure
+Sitecore 8.2 Azure              | https://doc.sitecore.net/cloud/working_with_sitecore_azure  
     
 ## Other Sitecore Resources
 C:\> choco install mongodb  
