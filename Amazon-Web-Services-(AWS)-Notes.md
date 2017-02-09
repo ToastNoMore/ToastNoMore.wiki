@@ -3,5 +3,6 @@ Certification Preparation | https://aws.amazon.com/certification/certification-p
 
 CloudFormation Designer | https://console.aws.amazon.com/cloudformation/designer  
 * Cloud Formation Documents | http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/working-with-templates-cfn-designer.html   
+* acloud.guru examples https://github.com/acantril/aCloudGuru-AdvancedCloudFormation 
 
  
