@@ -6,4 +6,5 @@ CloudFormation Designer | https://console.aws.amazon.com/cloudformation/designer
     * Pseudo Paramter Reference | http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/pseudo-parameter-reference.html
 * acloud.guru examples https://github.com/acantril/aCloudGuru-AdvancedCloudFormation 
 
- 
+## VIDEOS
+What is Cloud Computing? | https://www.youtube.com/watch?v=j8wRkZLbkzw
