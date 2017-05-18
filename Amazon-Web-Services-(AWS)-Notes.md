@@ -1,4 +1,5 @@
 White Papers | https://aws.amazon.com/whitepapers/  
+Analyst Reports | https://aws.amazon.com/resources/analyst-reports/
 Certification Preparation | https://aws.amazon.com/certification/certification-prep/    
 
 CloudFormation Designer | https://console.aws.amazon.com/cloudformation/designer
