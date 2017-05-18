@@ -8,3 +8,9 @@ CloudFormation Designer | https://console.aws.amazon.com/cloudformation/designer
 
 ## VIDEOS
 What is Cloud Computing? | https://www.youtube.com/watch?v=j8wRkZLbkzw
+1. Pay for infrastructure as you need it
+2. Lower total cost of IT
+3. You don't need to guess capacity 
+4. Increase innovation: experiment fast with low cost and low risk
+5. Get rid of undifferentiated heavy lifting
+6. Go global instantly
