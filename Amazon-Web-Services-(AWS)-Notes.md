@@ -13,4 +13,4 @@ What is Cloud Computing? | https://www.youtube.com/watch?v=j8wRkZLbkzw
 3. You don't need to guess capacity 
 4. Increase innovation: experiment fast with low cost and low risk
 5. Get rid of undifferentiated heavy lifting
-6. Go global instantly
+6. Go global instantly (9 regions, 25 Availability Zones (2013))
