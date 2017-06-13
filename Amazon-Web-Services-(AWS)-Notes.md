@@ -15,3 +15,18 @@ What is Cloud Computing? | https://www.youtube.com/watch?v=j8wRkZLbkzw
 4. Increase innovation: experiment fast with low cost and low risk
 5. Get rid of undifferentiated heavy lifting
 6. Go global instantly (9 regions, 25 Availability Zones (2013))
+
+
+## EBS
+I/O Credits: 5,400,000 initial balance  
+Max burst performance: 3,000 IOPS  
+  
+                                     (Credit balance)
+       Burst duration  =  ------------------------------------  
+                          (Burst IOPS) - 3(Volume size in GiB)
+  
+Each volume receives an initial I/O credit balance of 5.4 million I/O credits, which is enough to sustain the maximum burst performance of 3,000 IOPS for 30 minutes.   
+   
+http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSVolumeTypes.html  
+
+
